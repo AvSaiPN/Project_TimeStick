@@ -3,6 +3,7 @@ An offline, physical, time-management Tool for students.
 
 # Current Status: 
   -December 17th, 2026: Realized there's no point trying to rush V0. Will complete all features and design enclosure properly. Will add more firmware features as well. New timeline depends on features to be added. Estimated Finishing Date: January 15th, 2027.
+  ## Status History
   - December 7th, 2026: Firmware is nearly completed; only LEDS and buzzer (with a toggle switch) remain to be incorporated. Have not worked on the project for a while due to a variety of reasons (excuses). Will set a schedule and stick to it ASAP. Estimated completion date remains the same; January First, 2027.
   - [I plan on working constantly on this project through the first week of the Christmas Break until V0 is completed. Will design enclosure once hardware and firmware is completed. Images and videos taken during the construction of the project will be uploaded during this week]
   - September 29th, 2026:  Currently working on V0, with an expected date of completion (for this prototype) of January First, 2027. Should help with your New Year Resolutions.
